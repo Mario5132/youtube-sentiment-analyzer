@@ -1,0 +1,15 @@
+# Environment folders
+.venv/
+venv/
+__pycache__/
+
+# API keys
+.env
+
+# Editor and cache
+.vscode/
+.streamlit/
+.ipynb_checkpoints/
+
+# Output files
+*.csv

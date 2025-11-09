@@ -1,0 +1,9 @@
+streamlit
+google-api-python-client
+textblob
+vaderSentiment
+python-dotenv
+matplotlib
+pandas
+plotly
+wordcloud
